@@ -1,0 +1,21 @@
+:root {
+  color-scheme: light;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f4f8fc;
+  color: #102b42;
+  font: 16px/1.6 "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+}
+h1, h2, p {
+  margin: 0;
+}
+h1 {
+  line-height: 1.15;
+}
+h2 {
+  line-height: 1.2;
+}
